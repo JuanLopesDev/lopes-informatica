@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply font-body bg-white text-ink dark:bg-ink dark:text-ice antialiased;
+}
+h1,
+h2,
+h3 {
+  @apply font-display tracking-tight;
+}
+section {
+  scroll-margin-top: 6rem;
+}
+@keyframes loop {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.loop-track {
+  animation: loop 30s linear infinite;
+}
+.loop:hover .loop-track {
+  animation-play-state: paused;
+}
+@keyframes quote-button-pulse {
+  0%, 18%, 100% {
+    transform: none;
+  }
+  9% {
+    transform: translateY(-3px) scale(1.015);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quote-button-pulse:not(:hover, :focus-visible) {
+    animation: quote-button-pulse 4.6s ease-in-out 1.4s infinite;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loop-track {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
