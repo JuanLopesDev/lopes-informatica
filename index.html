@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}document.documentElement.dataset.tema=t||(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro')})()</script>
 <title>Lopes Informática | Manutenção de computadores</title>
 <meta name="claude:search" content="Site institucional de uma empresa de manutenção de computadores, com serviços, diferenciais, etapas do atendimento, perguntas frequentes e orçamento pelo WhatsApp. Visual claro e corporativo, branco e azul.">
 <meta name="description" content="Manutenção, montagem, formatação e suporte técnico para computadores e notebooks. Solicite um orçamento pelo WhatsApp.">
@@ -11,7 +10,7 @@
 <link rel="preload" href="assets/fonte.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Plus Jakarta Sans";src:url(assets/fonte.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{--cartao:#fff;--azul:#004EFB;--azul-esc:#003BC2;--azul-claro:#EAF0FF;--marinho:#0B1736;--grafite:#4A5568;--linha:#E3E8F0;--nevoa:#F8FAFC;--branco:#fff;--sombra:0 1px 2px rgba(11,23,54,.04),0 8px 24px -16px rgba(11,23,54,.18);color-scheme:light}
+:root{--azul:#004EFB;--azul-esc:#003BC2;--azul-claro:#EAF0FF;--marinho:#0B1736;--grafite:#4A5568;--linha:#E3E8F0;--nevoa:#F8FAFC;--branco:#fff;--sombra:0 1px 2px rgba(11,23,54,.04),0 8px 24px -16px rgba(11,23,54,.18);color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--branco);color:var(--grafite);line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -44,9 +43,9 @@ img{max-width:100%;display:block}
 .fx .rv{opacity:0;translate:0 26px}
 .fx .rv.visto{opacity:1;translate:0 0;transition:opacity .6s var(--d),translate .6s var(--d),border-color .2s,box-shadow .25s}
 .fx .rv.pronto{transition:translate .2s,border-color .2s,box-shadow .25s}
-.fx .motivos .rv.pronto:hover{translate:0 -5px}
-.fx .base .rota{stroke-dasharray:10 6;animation:sinal 1.2s linear infinite}
-@keyframes sinal{to{stroke-dashoffset:-22}}
+.fx .rv.pronto:hover{translate:0 -5px}
+.fx .mapa>svg path{stroke-dasharray:10 6;animation:sinal 1.2s linear infinite}
+@keyframes sinal{to{stroke-dashoffset:-16}}
 .fx .conversa.visto span{animation:sobe .5s backwards}
 .conversa span:nth-of-type(2){animation-delay:.5s!important}.conversa span:nth-of-type(3){animation-delay:1s!important}.conversa span:nth-of-type(4){animation-delay:1.5s!important}
 .fx .conversa:not(.visto) span{opacity:0}
@@ -54,32 +53,6 @@ img{max-width:100%;display:block}
 @keyframes chama{0%{box-shadow:0 0 0 0 rgba(0,78,251,.45)}70%,100%{box-shadow:0 0 0 16px rgba(0,78,251,0)}}
 .btn{transition:background-color .2s,border-color .2s,color .2s,translate .2s}
 .btn:hover{translate:0 -2px}
-</style>
-<style>
-.logo-dark{display:none!important}
-.tema{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:var(--marinho);cursor:pointer}
-.tema .sol,[data-tema="escuro"] .tema .lua{display:none}
-[data-tema="escuro"] .tema .sol{display:block}
-@media(max-width:1100px){.tema{margin-left:auto}.barra{gap:12px}}
-[data-tema="escuro"]{--cartao:#111827;--azul-claro:#16244A;--marinho:#EEF2FF;--grafite:#A9B4CA;--linha:#232D45;--nevoa:#0D1322;--branco:#090D18;--sombra:none;color-scheme:dark}
-[data-tema="escuro"] .logo-claro{display:none!important}
-[data-tema="escuro"] .logo-dark{display:block!important}
-[data-tema="escuro"] :is(header,nav,.menu,.hero,.faq,details,.motivos li,.mapa,form,.btn-s){background:var(--branco)}
-[data-tema="escuro"] :is(details,.motivos li,form){background:var(--cartao)}
-[data-tema="escuro"] .hero{background:radial-gradient(60% 80% at 78% 40%,#102463 0,transparent 70%),var(--branco)}
-[data-tema="escuro"] .btn-s{border-color:var(--linha)}
-[data-tema="escuro"] .cena img{-webkit-mask:none;mask:none;border-radius:24px;filter:brightness(.9)}
-[data-tema="escuro"] .cena{margin-right:0}
-[data-tema="escuro"] :is(.hero h1 em,.hero .sobretitulo,nav a:hover,nav a[aria-current],.seta,.svc .ico,.motivos .ico){color:#6F9BFF}
-[data-tema="escuro"] :is(input,select,textarea){background:var(--branco);border-color:var(--linha)}
-[data-tema="escuro"] .atend{background:#101A35}
-[data-tema="escuro"] .conversa span{background:#EEF2FF;color:#0B1736}
-[data-tema="escuro"] .conversa span.cli{background:#0B1736;color:#fff}
-[data-tema="escuro"] :is(.passos small.voce,.topo span){background:#fff;color:#0B1736}
-[data-tema="escuro"] .svc:last-child :is(.ico,.seta){color:#fff;background-color:transparent}
-[data-tema="escuro"] .svc:last-child .ico{background:#fff;color:#004EFB}
-[data-tema="escuro"] .mapa-base iframe{filter:invert(.92) hue-rotate(180deg) saturate(.8)}
-[data-tema="escuro"] .contato{background:#062A87}
 </style>
 </head>
 <body>
@@ -126,12 +99,11 @@ header{box-shadow:0 8px 24px -22px rgba(11,23,54,.4)}
 <header>
 <i class="progresso" aria-hidden="true"></i>
 <div class="wrap barra">
- <a class="marca" href="#inicio"><img class="logo-claro" src="assets/logo.png" alt="Lopes Informática, manutenção de computadores" width="1086" height="362"><img class="logo-dark" src="assets/logo-escuro.png" alt="Lopes Informática, manutenção de computadores" width="1086" height="362"></a>
+ <a class="marca" href="#inicio"><img src="assets/logo.png" alt="Lopes Informática, manutenção de computadores" width="1086" height="362"></a>
  <nav id="nav" aria-label="Principal"><ul>
   <li><a href="#inicio" aria-current="true">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#contato">Contato</a></li>
  </ul></nav>
  <a class="btn btn-p wa" data-msg="Olá! Gostaria de solicitar um orçamento." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg><use href="#zap"/></svg>Solicitar orçamento</a>
- <button class="tema" type="button" aria-label="Usar tema escuro"><svg class="lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg></button>
  <button class="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 </header>
@@ -161,7 +133,7 @@ header{box-shadow:0 8px 24px -22px rgba(11,23,54,.4)}
 <section class="hero" id="inicio">
 <div class="wrap">
  <div>
-  <p class="sobretitulo">Base no Retiro, Volta Redonda</p>
+  <p class="sobretitulo">Soluções inteligentes em informática</p>
   <h1>Seu computador, sempre no melhor <em>desempenho</em></h1>
   <p>Manutenção, montagem, formatação, upgrades e suporte técnico para o seu computador ou notebook.</p>
   <div class="acoes">
@@ -178,38 +150,50 @@ header{box-shadow:0 8px 24px -22px rgba(11,23,54,.4)}
 .cinza{background:var(--nevoa);border-block:1px solid var(--linha)}
 .titulo{max-width:36rem;margin-bottom:48px}
 .titulo p{margin-top:14px;font-size:1.05rem}
+.servicos{padding:clamp(64px,8vw,104px) 0;background:linear-gradient(180deg,#EDF2FF,#F7F9FF)}
+.servicos .titulo{max-width:36rem}
+.mosaico{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.svc{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:24px;background:#fff;border:1px solid #DCE4F7;border-radius:18px;padding:28px;text-decoration:none;box-shadow:var(--sombra);transition:translate .2s,border-color .2s}
+.svc:hover{translate:0 -5px;border-color:var(--azul)}
+.svc h3{margin-bottom:8px;font-size:1.15rem;line-height:1.3}
+.svc p{font-size:.93rem;margin-bottom:16px}
+.pedir{font-size:.9rem;font-weight:700;color:var(--azul)}
+.pedir i{font-style:normal;display:inline-block;transition:translate .2s}
+.svc:hover .pedir i{translate:5px 0}
 .ico{width:32px;height:32px;color:var(--azul);fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.servicos{padding:clamp(72px,9vw,120px) 0;background:var(--nevoa);border-block:1px solid var(--linha)}
-.servicos .titulo{max-width:34rem;margin-inline:auto;text-align:center}
-.lista{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.svc{display:flex;flex-direction:column;align-items:flex-start;gap:36px;background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:26px;text-decoration:none;transition:translate .2s,border-color .2s,box-shadow .25s}
-.svc .ico{width:52px;height:52px;padding:13px;border-radius:14px;background:var(--azul-claro)}
-.svc h3{font-size:1.08rem;font-weight:700;line-height:1.3;margin-bottom:8px}
-.svc p{font-size:.9rem;line-height:1.55}
-.svc div{flex:1}
-.seta{font-size:.86rem;font-weight:700;color:var(--azul)}
-.seta i{font-style:normal;display:inline-block;transition:translate .2s}
-.svc:hover{translate:0 -4px;border-color:var(--azul);box-shadow:0 20px 34px -26px rgba(0,50,180,.55)}
-.svc:hover .seta i{translate:4px 0}
-.svc:last-child{background:var(--azul);border-color:var(--azul);color:#fff}
-.svc:last-child h3,.svc:last-child .seta{color:#fff}
-.svc:last-child .ico{background:#fff;color:#004EFB}
-@media(max-width:980px){.lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.lista{grid-template-columns:minmax(0,1fr)}.svc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 16px;padding:20px}.svc .seta{grid-column:2}.svc .ico{width:46px;height:46px;padding:11px}}
+.svc>.ico{width:58px;height:58px;padding:14px;border-radius:14px;background:var(--azul-claro)}
+.grande{grid-column:span 3;min-height:300px}
+.grande h3{font-size:clamp(1.4rem,2.4vw,1.85rem)}
+.grande p{font-size:1.02rem;max-width:22em}
+.medio{grid-column:span 2}
+.largo{grid-column:span 3;flex-direction:row;justify-content:flex-start;align-items:center}
+.azul{background:var(--azul);border-color:var(--azul);color:#fff}
+.azul h3,.azul .pedir{color:#fff}
+.azul>.ico{background:#fff}
+.claro{background:linear-gradient(135deg,#fff 40%,#DCE7FF)}
+.trilhas{position:absolute;right:0;top:0;width:55%;fill:none;stroke:var(--azul);stroke-width:2;opacity:.35;pointer-events:none}
+.trilhas g{fill:var(--azul);stroke:none}
+.azul .trilhas{stroke:#fff;opacity:.45}.azul .trilhas g{fill:#fff}
+.impressora{background:var(--marinho);border-color:var(--marinho);color:#C9D3EA}
+.impressora h3{color:#fff}.impressora .pedir{color:#9DB8FF}
+.impressora>.ico{background:var(--azul);color:#fff}
+.duvida{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-top:32px;font-weight:600;color:var(--marinho)}
+@media(max-width:920px){.mosaico{grid-template-columns:repeat(2,minmax(0,1fr))}.grande,.largo{grid-column:span 2}.medio{grid-column:span 1}.mosaico .medio:nth-of-type(5){grid-column:span 2}}
+@media(max-width:600px){.mosaico{grid-template-columns:minmax(0,1fr)}.mosaico>*,.mosaico .medio:nth-of-type(5){grid-column:auto}.largo{flex-direction:column;align-items:flex-start}.grande{min-height:260px}.trilhas{width:60%}}
 </style>
 <section class="servicos" id="servicos">
 <div class="wrap">
 <div class="titulo"><h2>Nossos serviços<i class="ponto"></i></h2><p>Computadores, notebooks e instalação de impressoras. Escolha o serviço e a mensagem já vai pronta.</p></div>
- <div class="lista">
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para manutenção e reparo no meu computador." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6.500a4 4 0 0 0-5.200 5.200L4 17l3 3 5.300-5.300a4 4 0 0 0 5.200-5.200L15 12l-3-3z"/></svg><div><h3>Manutenção e Reparos</h3><p>Diagnóstico e conserto de falhas em computadores e notebooks.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para montagem de um computador." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM10 7h4M10 10h4M12 17h.01"/></svg><div><h3>Montagem de Computadores</h3><p>Peças escolhidas para o seu uso, montagem e testes.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para formatação e instalação de sistema." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4M8 20h8M12 7v6M9.500 10.500L12 13l2.500-2.500"/></svg><div><h3>Formatação e Instalação de Sistemas</h3><p>Sistema limpo, drivers e programas essenciais.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para upgrade de hardware." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><div><h3>Upgrades de Hardware</h3><p>SSD e mais memória para dar fôlego à sua máquina.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para limpeza e manutenção preventiva." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4l-7 7M9 10l5 5-4 6-7-7zM7 15l3 3"/></svg><div><h3>Limpeza e Manutenção Preventiva</h3><p>Limpeza interna e troca de pasta térmica.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para instalação e mapeamento de impressora." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg><div><h3>Instalação de Impressoras</h3><p>Instalação e mapeamento da impressora nos seus computadores.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Gostaria de um orçamento para suporte técnico." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1zM20 14h-3v5h2a1 1 0 0 0 1-1zM17 19c0 1.500-2 2-4 2"/></svg><div><h3>Suporte Técnico</h3><p>Ajuda com programas, rede, e-mail e dia a dia.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
-  <a class="svc wa" data-msg="Olá! Não sei qual serviço preciso, pode me ajudar?" target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM10 9a2 2 0 1 1 2.500 2c-.5.2-.5.5-.5 1M12 14h.01"/></svg><div><h3>Não sabe qual escolher?</h3><p>Descreva o problema e a gente orienta.</p></div><span class="seta">Pedir orçamento <i aria-hidden="true">→</i></span></a>
+ <div class="mosaico">
+  <a class="svc grande azul wa" data-msg="Olá! Gostaria de um orçamento para manutenção e reparo no meu computador." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="trilhas" viewBox="0 0 200 160" aria-hidden="true"><path d="M200 24h-60l-24 24H70M200 64h-42l-20 20v40M200 112h-30l-30 30h-40"/><g><circle cx="70" cy="48" r="5"/><circle cx="138" cy="124" r="5"/><circle cx="100" cy="142" r="5"/></g></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6.500a4 4 0 0 0-5.200 5.200L4 17l3 3 5.300-5.300a4 4 0 0 0 5.200-5.200L15 12l-3-3z"/></svg><div><h3>Manutenção e Reparos</h3><p>Diagnóstico e conserto de falhas em computadores e notebooks.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc grande claro wa" data-msg="Olá! Gostaria de um orçamento para montagem de um computador." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="trilhas" viewBox="0 0 200 160" aria-hidden="true"><path d="M200 24h-60l-24 24H70M200 64h-42l-20 20v40M200 112h-30l-30 30h-40"/><g><circle cx="70" cy="48" r="5"/><circle cx="138" cy="124" r="5"/><circle cx="100" cy="142" r="5"/></g></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM10 7h4M10 10h4M12 17h.01"/></svg><div><h3>Montagem de Computadores</h3><p>Peças escolhidas para o seu uso, montagem e testes.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc medio wa" data-msg="Olá! Gostaria de um orçamento para formatação e instalação de sistema." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4M8 20h8M12 7v6M9.500 10.500L12 13l2.500-2.500"/></svg><div><h3>Formatação e Instalação de Sistemas</h3><p>Sistema limpo, drivers e programas essenciais.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc medio wa" data-msg="Olá! Gostaria de um orçamento para upgrade de hardware." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><div><h3>Upgrades de Hardware</h3><p>SSD e mais memória para dar fôlego à sua máquina.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc medio wa" data-msg="Olá! Gostaria de um orçamento para limpeza e manutenção preventiva." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4l-7 7M9 10l5 5-4 6-7-7zM7 15l3 3"/></svg><div><h3>Limpeza e Manutenção Preventiva</h3><p>Limpeza interna e troca de pasta térmica.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc largo impressora wa" data-msg="Olá! Gostaria de um orçamento para instalação e mapeamento de impressora." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg><div><h3>Instalação de Impressoras</h3><p>Instalação e mapeamento da impressora nos seus computadores.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
+  <a class="svc largo wa" data-msg="Olá! Gostaria de um orçamento para suporte técnico." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5a1 1 0 0 1-1-1zM20 14h-3v5h2a1 1 0 0 0 1-1zM17 19c0 1.500-2 2-4 2"/></svg><div><h3>Suporte Técnico</h3><p>Ajuda com programas, rede, e-mail e dia a dia.</p><span class="pedir">Solicitar orçamento <i aria-hidden="true">→</i></span></div></a>
  </div>
+ <p class="duvida">Não sabe qual escolher? <a class="btn btn-s wa" data-msg="Olá! Não sei qual serviço preciso, pode me ajudar?" target="_blank" rel="noopener" href="https://wa.me/5524999357885">Falar no WhatsApp</a></p>
 </div>
 </section>
 
@@ -253,61 +237,89 @@ header{box-shadow:0 8px 24px -22px rgba(11,23,54,.4)}
 </section>
 
 <style>
-.sobre .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:center}
-.sobre .lead{margin-top:22px;font-size:1.35rem;line-height:1.5;font-weight:600;color:var(--marinho);max-width:22em}
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.sobre .lead{margin-top:22px;font-size:1.3rem;line-height:1.55;font-weight:600;color:var(--marinho);max-width:24em}
 .sobre .texto{margin-top:16px;max-width:34em}
 .sobre .btn{margin-top:30px}
-.mapa-base{background:var(--cartao);border:1px solid var(--linha);border-radius:20px;overflow:hidden;min-width:0}
-.mapa-base iframe{display:block;width:100%;height:360px;border:0}
-.endereco{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:22px 24px;border-top:1px solid var(--linha)}
-.endereco address{font-style:normal;font-size:.92rem}
-.endereco strong{display:block;color:var(--marinho);font-size:1.08rem}
-@media(max-width:860px){.sobre .wrap{grid-template-columns:minmax(0,1fr)}.mapa-base iframe{height:280px}}
+.mapa{background:#fff;border:1px solid var(--linha);border-radius:20px;box-shadow:var(--sombra);padding:clamp(20px,4vw,40px);text-align:center}
+.mapa img{width:min(340px,100%);height:auto;margin-inline:auto}
+.mapa>svg{display:block;width:100%;height:56px;margin-top:12px}
+.mapa ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mapa li{display:flex;flex-direction:column;align-items:center;gap:10px;border:1px solid var(--linha);border-radius:12px;background:var(--nevoa);padding:18px 4px;font-weight:700;font-size:.85rem;color:var(--marinho)}
+.mapa .local{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:22px;font-size:.9rem;font-weight:600}
+.mapa .local .ico{width:20px;height:20px}
+@media(max-width:860px){.sobre .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.mapa li{font-size:.74rem}}
 </style>
-<section class="faixa sobre" id="sobre">
+<section class="faixa cinza sobre" id="sobre">
 <div class="wrap">
- <div><h2>Sobre a Lopes<i class="ponto"></i></h2>
-  <p class="lead">Quem cuida do seu computador já cuidou de um laboratório inteiro.</p>
-  <p class="texto">A Lopes Informática nasceu no laboratório de informática do UGB, onde o trabalho era manter mais de 250 máquinas funcionando. É esse cuidado que vai para o seu computador, notebook ou impressora, em Volta Redonda e Barra Mansa.</p>
+ <div><h2>Sobre a empresa<i class="ponto"></i></h2>
+  <p class="lead">Entender o problema, indicar o que faz sentido e entregar o equipamento testado.</p>
+  <p class="texto">A Lopes Informática cuida de computadores e notebooks, além de instalar e mapear impressoras, em Volta Redonda, RJ, para quem precisa de tudo funcionando para trabalhar, estudar ou se divertir.</p>
   <a class="btn btn-p wa" data-msg="Olá! Quero saber mais sobre os serviços da Lopes Informática." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg><use href="#zap"/></svg>Conversar com a Lopes</a>
  </div>
- <div class="mapa-base">
-  <iframe title="Mapa da base da Lopes Informática na Avenida Maranhão, 195" src="https://www.google.com/maps?q=Avenida+Maranh%C3%A3o+195,+Retiro,+Volta+Redonda+-+RJ,+27274-090&amp;z=16&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <div class="endereco">
-   <address><strong>Avenida Maranhão, 195</strong>Retiro, Volta Redonda, RJ · CEP 27274-090</address>
-   <a class="btn btn-s" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avenida+Maranh%C3%A3o+195,+Retiro,+Volta+Redonda+-+RJ,+27274-090">Como chegar</a>
-  </div>
+ <div class="mapa">
+  <img src="assets/logo.png" alt="Lopes, manutenção de computadores" width="1086" height="362" loading="lazy">
+  <svg viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0v56M150 14l-20 18H62l-12 12v12M150 14l20 18h68l12 12v12" fill="none" stroke="#004EFB" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+  <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4M8 20h8"/></svg>Computadores</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v11H5zM2 19h20"/></svg>Notebooks</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg>Impressoras</li></ul>
+  <p class="local"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12zM12 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>Volta Redonda, RJ</p>
  </div>
 </div>
 </section>
 
 <style>
-.atend{background:var(--marinho);color:#C9D3EA;clip-path:polygon(0 48px,100% 0,100% calc(100% - 48px),0 100%);padding-block:clamp(112px,11vw,160px)}
-.atend .titulo p{color:#C9D3EA}
-.atend h2{color:#fff}
-.atend .titulo{max-width:none;text-align:center;margin:0 auto 64px}
-.passos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-.passos li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
-.passos li:not(:last-child)::after{content:"";position:absolute;top:43px;left:calc(50% + 56px);width:calc(100% - 84px);height:2px;background:repeating-linear-gradient(90deg,#5B87FF 0 10px,transparent 10px 18px)}
-.topo{position:relative;margin-bottom:24px}
-.topo .ico{width:88px;height:88px;padding:24px;border-radius:50%;background:var(--azul);color:#fff;box-shadow:0 0 0 8px rgba(91,135,255,.18)}
-.topo span{position:absolute;right:-8px;top:-4px;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--marinho);display:grid;place-items:center;font-weight:800;font-size:.95rem}
-.passos h3{color:#fff;margin-bottom:8px}
-.passos p{font-size:.93rem;margin-bottom:18px;max-width:22em}
-.passos small{margin-top:auto;font-size:.8rem;font-weight:700;color:#C9D3EA;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:4px 12px}
-.passos small.voce{color:var(--marinho);background:#fff;border-color:#fff}
-.comecar{text-align:center;margin-top:52px}
-@media(max-width:860px){.passos{grid-template-columns:minmax(0,1fr);gap:44px}.passos li:not(:last-child)::after{display:none}}
+.atend{background:#fff}
+.atend .titulo{max-width:none;text-align:center;margin:0 auto 48px}
+.fluxo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.abas{display:grid;gap:8px;align-content:center}
+.abas button{position:relative;overflow:hidden;display:flex;gap:18px;align-items:flex-start;text-align:left;font:inherit;background:transparent;border:1px solid transparent;border-radius:16px;padding:20px 22px;cursor:pointer;color:var(--grafite);transition:background-color .25s,border-color .25s}
+.abas button:hover{background:var(--nevoa)}
+.abas button[aria-selected=true]{background:#fff;border-color:#DCE4F7;box-shadow:0 18px 36px -24px rgba(0,40,140,.35)}
+.abas .ico{width:48px;height:48px;padding:12px;border-radius:12px;background:var(--azul-claro);transition:.25s}
+.abas [aria-selected=true] .ico{background:var(--azul);color:#fff}
+.abas b{display:block;color:var(--marinho);font-size:1.08rem}
+.abas em{display:block;font-style:normal;font-size:.92rem;line-height:1.55;margin-top:2px}
+.abas i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--azul);transform-origin:left;transform:scaleX(0)}
+.fluxo.auto [aria-selected=true] i{animation:enche 4.5s linear forwards}
+.fluxo.auto:hover i,.fluxo.auto:focus-within i{animation-play-state:paused}
+@keyframes enche{to{transform:scaleX(1)}}
+.visor{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:420px;border-radius:24px;background:linear-gradient(150deg,#EAF0FF,#D9E5FF);padding:clamp(20px,4vw,48px);overflow:hidden}
+.visor::before{content:"";position:absolute;top:34px;right:-56px;width:200px;height:18px;background:var(--azul);transform:rotate(45deg)}
+.tela{position:relative;width:min(360px,100%);background:#fff;border-radius:18px;box-shadow:0 30px 50px -30px rgba(0,30,110,.45);padding:28px;display:grid;gap:12px}
+.tela[hidden]{display:none}
+.fx .tela{animation:sobe .45s}
+.bolha{background:#F1F4FA;color:var(--marinho);border-radius:14px 14px 14px 3px;padding:11px 15px;justify-self:start;max-width:88%;font-size:.93rem}
+.bolha.eu{background:var(--azul);color:#fff;border-radius:14px 14px 3px 14px;justify-self:end}
+.tela svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lista{list-style:none}
+.lista li{display:flex;gap:12px;align-items:center;padding:12px 0;font-weight:600;color:var(--marinho)}
+.lista li+li{border-top:1px solid var(--linha)}
+.lista svg{color:var(--azul)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;font-size:.93rem}
+dd{color:var(--marinho);font-weight:700;text-align:right}
+.aprovado{display:flex;justify-content:center;gap:10px;align-items:center;background:var(--azul);color:#fff;border-radius:10px;padding:13px;font-weight:700;margin-top:8px}
+.nota-ex{position:relative;font-size:.8rem;color:var(--grafite)}
+.comecar{text-align:center;margin-top:44px}
+@media(max-width:900px){.fluxo{grid-template-columns:minmax(0,1fr)}.visor{min-height:400px;order:-1}.abas em{display:none}.abas [aria-selected=true] em{display:block}}
 </style>
 <section class="faixa atend" id="atendimento">
 <div class="wrap">
- <div class="titulo"><h2>Como funciona o atendimento<i class="ponto"></i></h2><p>Quatro etapas, da primeira mensagem à entrega.</p></div>
- <ol class="passos">
-  <li><div class="topo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg><span aria-hidden="true">1</span></div><h3>Você chama</h3><p>Envie pelo WhatsApp o modelo do equipamento e o que está acontecendo.</p><small class="voce">Sua vez</small></li>
-  <li><div class="topo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg><span aria-hidden="true">2</span></div><h3>Diagnóstico</h3><p>O equipamento é avaliado para identificar a causa do problema.</p><small>Com a Lopes</small></li>
-  <li><div class="topo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 14l2 2 4-4"/></svg><span aria-hidden="true">3</span></div><h3>Orçamento e aprovação</h3><p>Você recebe a explicação e o valor. O serviço só começa com o seu sim.</p><small class="voce">Sua vez</small></li>
-  <li><div class="topo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.400 7.800-8 9-4.600-1.200-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span aria-hidden="true">4</span></div><h3>Entrega testada</h3><p>Depois do serviço e dos testes, combinamos a retirada ou entrega.</p><small>Com a Lopes</small></li>
- </ol>
+ <div class="titulo"><h2>Como funciona o atendimento<i class="ponto"></i></h2><p>Toque em cada etapa para ver o que acontece.</p></div>
+ <div class="fluxo">
+  <div class="abas" role="tablist" aria-label="Etapas do atendimento" aria-orientation="vertical">
+   <button type="button" role="tab" id="aba0" aria-controls="tela0" aria-selected="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg><span><b>Você chama</b><em>Envie pelo WhatsApp o modelo do equipamento e o que está acontecendo.</em></span><i aria-hidden="true"></i></button>
+   <button type="button" role="tab" id="aba1" aria-controls="tela1" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg><span><b>Diagnóstico</b><em>O equipamento é avaliado para identificar a causa do problema.</em></span><i aria-hidden="true"></i></button>
+   <button type="button" role="tab" id="aba2" aria-controls="tela2" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 14l2 2 4-4"/></svg><span><b>Orçamento e aprovação</b><em>Você recebe a explicação e o valor. O serviço só começa com o seu sim.</em></span><i aria-hidden="true"></i></button>
+   <button type="button" role="tab" id="aba3" aria-controls="tela3" aria-selected="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.500-3.400 7.800-8 9-4.600-1.200-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg><span><b>Entrega testada</b><em>Depois do serviço e dos testes, combinamos a retirada ou entrega.</em></span><i aria-hidden="true"></i></button>
+  </div>
+  <div class="visor">
+    <div class="tela" role="tabpanel" id="tela0" aria-labelledby="aba0"><p class="bolha eu">Oi! Meu notebook está muito lento.</p><p class="bolha">Olá! Qual é a marca e o modelo?</p><p class="bolha eu">Já te mando uma foto.</p></div>
+    <div class="tela" role="tabpanel" id="tela1" aria-labelledby="aba1" hidden><h3>Avaliando o notebook</h3><ul class="lista"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Disco</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Memória</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Temperatura</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Sistema</li></ul></div>
+    <div class="tela" role="tabpanel" id="tela2" aria-labelledby="aba2" hidden><h3>Seu orçamento</h3><dl><dt>Problema</dt><dd>Disco antigo</dd><dt>Solução</dt><dd>Troca por um SSD</dd><dt>Valor</dt><dd>Informado antes de começar</dd></dl><p class="aprovado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Aprovado por você</p></div>
+    <div class="tela" role="tabpanel" id="tela3" aria-labelledby="aba3" hidden><h3>Pronto para entregar</h3><ul class="lista"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Liga normalmente</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Sistema funcionando</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Arquivos conferidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Retirada combinada</li></ul></div>
+    <p class="nota-ex">Exemplo ilustrativo de um atendimento</p>
+  </div>
+ </div>
  <div class="comecar"><a class="btn btn-p wa" data-msg="Olá! Quero iniciar um atendimento." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg><use href="#zap"/></svg>Começar pelo WhatsApp</a></div>
 </div>
 </section>
@@ -353,7 +365,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--azul)}
 <div class="wrap">
  <div><h2>Solicite seu orçamento<i class="ponto"></i></h2>
   <p>Conte o que está acontecendo. A mensagem é montada para você e abre no WhatsApp, pronta para enviar.</p>
-  <ul class="dados"><li><strong>WhatsApp</strong>(24) 99935-7885</li><li><strong>Base</strong>Avenida Maranhão, 195, Retiro, Volta Redonda, RJ</li></ul>
+  <ul class="dados"><li><strong>WhatsApp</strong>(24) 99935-7885</li><li><strong>Cidade</strong>Volta Redonda, RJ</li></ul>
  </div>
  <form id="form">
   <label for="nome">Seu nome<input id="nome" autocomplete="name"></label>
@@ -366,14 +378,40 @@ input:focus,select:focus,textarea:focus{border-color:var(--azul)}
 </main>
 
 <style>
-footer{border-top:1px solid var(--linha);background:var(--nevoa);padding:40px 0 96px;font-size:.88rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
-footer img{width:200px;height:auto}
+footer{background:var(--nevoa);font-size:.93rem}
+.divisor{display:flex;align-items:center;height:14px;margin-top:-7px}
+.divisor i{flex:1;height:2px;background:var(--azul)}
+.divisor i:first-child,.divisor i:last-child{flex:none;width:12px;height:12px;border-radius:50%}
+.divisor b{width:min(240px,34%);height:14px;margin:0 8px;background:var(--azul);clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,14px 100%)}
+.divisor{padding-inline:max(20px,(100% - 1160px)/2)}
+.rodape{display:grid;grid-template-columns:1.4fr .8fr 1.1fr 1.1fr;gap:40px;padding-block:64px 48px}
+.rodape img{width:230px;height:auto;margin-left:-17px}
+.rodape .resumo{margin-top:12px;max-width:26em}
+footer h2{font-size:1rem;letter-spacing:-.01em;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:not(.btn):not(.flutua){text-decoration:none;transition:color .2s}
+footer a:not(.btn):not(.flutua):hover{color:var(--azul);text-decoration:underline;text-underline-offset:4px}
+.contatos p{margin-bottom:14px}
+.contatos strong{display:block;color:var(--marinho);font-size:1.25rem}
+.contatos .btn{min-height:46px}
+.base{border-top:1px solid var(--linha);padding-block:22px 90px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.85rem}
+.base a{font-weight:700;color:var(--marinho)}
+@media(max-width:920px){.rodape{grid-template-columns:1fr 1fr}.marca-rodape,.contatos{grid-column:1/-1}}
+@media(max-width:460px){.rodape{grid-template-columns:minmax(0,1fr)}}
 .flutua{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:14px;background:var(--azul);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(0,78,251,.6);transition:opacity .2s,visibility .2s}
 .flutua svg{width:28px;height:28px}
 .flutua.oculto{opacity:0;visibility:hidden}
 </style>
-<footer><div class="wrap"><img class="logo-claro" src="assets/logo.png" alt="Lopes, manutenção de computadores" width="1086" height="362" loading="lazy"><img class="logo-dark" src="assets/logo-escuro.png" alt="Lopes, manutenção de computadores" width="1086" height="362" loading="lazy"><p>© <span id="ano">2026</span> Lopes Informática. Av. Maranhão, 195, Retiro, Volta Redonda, RJ.</p></div></footer>
+<footer>
+<div class="divisor" aria-hidden="true"><i></i><i></i><b></b><i></i><i></i></div>
+<div class="wrap rodape">
+ <div class="marca-rodape"><img src="assets/logo.png" alt="Lopes, manutenção de computadores" width="1086" height="362" loading="lazy"><p class="resumo">Manutenção, montagem, formatação e suporte técnico para computadores e notebooks.</p></div>
+ <div><h2>Navegação</h2><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#atendimento">Atendimento</a></li><li><a href="#faq">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul></div>
+ <div><h2>Serviços</h2><ul><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para manutenção e reparo." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Manutenção e reparos</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para montagem de um computador." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Montagem de computadores</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para formatação e instalação de sistema." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Formatação de sistemas</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para upgrade de hardware." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Upgrades de hardware</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para limpeza preventiva." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Limpeza preventiva</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para instalação e mapeamento de impressora." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Instalação de impressoras</a></li><li><a class="wa" data-msg="Olá! Gostaria de um orçamento para suporte técnico." target="_blank" rel="noopener" href="https://wa.me/5524999357885">Suporte técnico</a></li></ul></div>
+ <div class="contatos"><h2>Fale com a Lopes</h2><p>WhatsApp<strong>(24) 99935-7885</strong></p><p>Volta Redonda, RJ</p><a class="btn btn-p wa" data-msg="Olá! Gostaria de solicitar um orçamento." target="_blank" rel="noopener" href="https://wa.me/5524999357885"><svg><use href="#zap"/></svg>Solicitar orçamento</a></div>
+</div>
+<div class="wrap base"><p>© <span id="ano">2026</span> Lopes Informática. Todos os direitos reservados.</p><a href="#inicio">Voltar ao topo ↑</a></div>
+</footer>
 <a class="flutua wa oculto" data-msg="Olá! Gostaria de solicitar um orçamento." target="_blank" rel="noopener" href="https://wa.me/5524999357885" aria-label="Falar no WhatsApp"><svg><use href="#zap"/></svg></a>
 
 <script>
@@ -433,22 +471,31 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const el = e.target; el.classList.add('visto'); ver.unobserve(el);
     setTimeout(() => el.classList.add('pronto'), 1100);
   }), { threshold: .2 });
-  document.querySelectorAll('.svc,.motivos li,.destaque-orc,.passos li,.mapa-base,details').forEach(el => {
+  document.querySelectorAll('.svc,.motivos li,.destaque-orc,.mapa,details').forEach(el => {
     el.classList.add('rv');
     el.style.setProperty('--d', `${[...el.parentElement.children].indexOf(el) % 4 * 110}ms`);
     ver.observe(el);
   });
   ver.observe(document.querySelector('.conversa'));
 }
-const tema = document.querySelector('.tema');
-const rotular = () => tema.setAttribute('aria-label', document.documentElement.dataset.tema === 'escuro' ? 'Usar tema claro' : 'Usar tema escuro');
-tema.onclick = () => {
-  const novo = document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro';
-  document.documentElement.dataset.tema = novo;
-  try { localStorage.setItem('tema', novo); } catch (e) {}
-  rotular();
-};
-rotular();
+// Etapas do atendimento: clique, setas e avanço automático
+const fluxo = document.querySelector('.fluxo'), etapas = [...fluxo.querySelectorAll('[role=tab]')];
+function etapa(n) {
+  etapas.forEach((t, i) => { t.setAttribute('aria-selected', i === n); $('tela' + i).hidden = i !== n; });
+}
+etapas.forEach((t, i) => {
+  t.addEventListener('click', () => { fluxo.classList.remove('auto'); etapa(i); });
+  t.addEventListener('animationend', () => etapa((i + 1) % etapas.length));
+  t.addEventListener('keydown', e => {
+    const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+    if (!d) return;
+    e.preventDefault(); fluxo.classList.remove('auto');
+    const n = (i + d + 4) % 4; etapa(n); etapas[n].focus();
+  });
+});
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { fluxo.classList.add('auto'); o.disconnect(); } }, { threshold: .3 }).observe(fluxo);
+}
 $('ano').textContent = new Date().getFullYear();
 </script>
 </body>
